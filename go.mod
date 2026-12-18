@@ -1,14 +1,28 @@
-module github.com/jeroendk/chatApplication
+module github.com/jeroendk/go-vuejs-chat
 
-go 1.14
+go 1.26.0
 
 require (
-	github.com/dgrijalva/jwt-go v3.2.0+incompatible
-	github.com/gin-gonic/gin v1.6.3
-	github.com/go-redis/redis v6.15.9+incompatible
-	github.com/go-redis/redis/v8 v8.3.1
-	github.com/google/uuid v1.1.2
-	github.com/gorilla/websocket v1.4.2
-	github.com/mattn/go-sqlite3 v2.0.3+incompatible
-	golang.org/x/crypto v0.0.0-20201124201722-c8d3bf9c5392
+	github.com/alicebob/miniredis/v2 v2.41.0
+	github.com/coder/websocket v1.8.17
+	github.com/golang-jwt/jwt/v5 v5.4.0
+	github.com/google/uuid v1.6.0
+	github.com/redis/go-redis/v9 v9.24.1
+	golang.org/x/crypto v0.62.0
+	golang.org/x/time v0.16.0
+	modernc.org/sqlite v1.64.0
+)
+
+require (
+	github.com/cespare/xxhash/v2 v2.3.0 // indirect
+	github.com/dustin/go-humanize v1.1.0 // indirect
+	github.com/mattn/go-isatty v0.0.24 // indirect
+	github.com/ncruces/go-strftime v1.1.0 // indirect
+	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
+	github.com/yuin/gopher-lua v1.1.1 // indirect
+	go.uber.org/atomic v1.12.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	modernc.org/libc v1.80.1 // indirect
+	modernc.org/mathutil v1.7.1 // indirect
+	modernc.org/memory v1.12.1 // indirect
 )
