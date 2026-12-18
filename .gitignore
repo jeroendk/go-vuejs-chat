@@ -1,0 +1,11 @@
+# Go build output
+/chat
+
+# SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# Frontend
+web/node_modules/
+web/dist/
